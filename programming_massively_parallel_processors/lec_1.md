@@ -12,6 +12,8 @@
 
 - Cpu frequency has plateaued.
   - We cant turn them on/off faster. It will produce so much heat.
+  - Most cpu growth is happening in adding more cores.
+  - Single core perf has increased little due to improved design (low heat generation leading to higher base clock) and more number of transistors.
 
 ## CPU vs GPU Design Differences
 
